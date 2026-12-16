@@ -1,0 +1,1 @@
+{ "name": "dashboard-mac-pipeline", "private": true, "dependencies": { "acorn": "^8.11.0", "csv-parse": "^5.5.0" } }
